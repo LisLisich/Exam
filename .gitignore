@@ -1,0 +1,15 @@
+**/bin/
+**/obj/
+**/.vs/
+**/.idea/
+**/build/
+**/.gradle/
+**/local.properties
+**/TestResults/
+**/__pycache__/
+*.user
+*.exe
+*.obj
+~$*
+*.pdb
+*.apk
