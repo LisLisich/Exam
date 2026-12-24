@@ -1,0 +1,17 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:fitsSystemWindows="true">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="match_parent"
+        android:orientation="vertical" android:padding="18dp">
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:text="Скорость" android:textColor="#16443D" android:textSize="28sp" android:textStyle="bold"/>
+    <Switch android:id="@+id/reverse" android:layout_width="match_parent" android:layout_height="52dp"
+        android:text="Из км/ч в м/с"/>
+    <EditText android:id="@+id/value" android:layout_width="match_parent" android:layout_height="60dp"
+        android:inputType="numberDecimal" android:digits="0123456789,." android:maxLength="18" android:hint="Скорость, м/с"/>
+    <Button android:id="@+id/calculate" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:backgroundTint="#17685D" android:textColor="#FFFFFF" android:text="Calculate"/>
+    <Button android:id="@+id/clear" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Clear"/>
+    <ListView android:id="@+id/history" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1"/>
+    </LinearLayout>
+</LinearLayout>
