@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/root" android:layout_width="match_parent"
+    android:layout_height="match_parent" android:orientation="vertical"
+    android:padding="12dp" android:background="#FFFFFF">
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:text="Повтор текста" android:textStyle="bold"
+        android:textColor="#143556" android:textSize="22sp" android:padding="4dp"/>
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="horizontal">
+        <EditText android:id="@+id/text" android:layout_width="0dp" android:layout_weight="2"
+            android:layout_height="54dp" android:layout_margin="3dp" android:padding="10dp"
+            android:hint="Текст" android:inputType="text" android:singleLine="true"
+            android:imeOptions="actionNext" android:nextFocusForward="@id/count"/>
+        <EditText android:id="@+id/count" android:layout_width="0dp" android:layout_weight="1"
+            android:layout_height="54dp" android:layout_margin="3dp" android:padding="10dp"
+            android:hint="Сколько" android:inputType="number" android:singleLine="true"
+            android:imeOptions="actionDone"/>
+    </LinearLayout>
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="horizontal">
+        <Button style="@style/Action" android:id="@+id/angle" android:text="&lt;&gt;"/>
+        <Button style="@style/Action" android:id="@+id/round" android:text="()"/>
+        <Button style="@style/Action" android:id="@+id/square" android:text="[]"/>
+        <Button style="@style/Action" android:id="@+id/curly" android:text="{}"/>
+    </LinearLayout>
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="horizontal">
+        <Button style="@style/Action" android:id="@+id/theme1" android:text="Тема 1"/>
+        <Button style="@style/Action" android:id="@+id/theme2" android:text="Тема 2"/>
+        <Button style="@style/Action" android:id="@+id/clear" android:text="Clear"/>
+    </LinearLayout>
+    <ListView android:id="@+id/list" android:layout_width="match_parent"
+        android:layout_height="0dp" android:layout_weight="1" android:layout_marginTop="6dp"/>
+</LinearLayout>
