@@ -1,0 +1,12 @@
+plugins { id 'com.android.application' version '9.5.3' }
+android {
+    namespace 'study.brackets'
+    compileSdk { version = release(37) }
+    defaultConfig {
+        applicationId 'study.brackets'
+        minSdk 24
+        targetSdk 37
+        versionCode 1
+        versionName '1.0'
+    }
+}
